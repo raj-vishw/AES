@@ -1,0 +1,427 @@
+=== START ENCRYPTION ===
+
+--- Encrypting New Block ---
+  [Initial AddRoundKey] State: 
+    de 18 a9 f6 
+    3b 65 82 6c 
+    86 73 d7 7e 
+    d9 10 03 d1 
+Round 1:
+  [After SubBytes] State: 
+    1d ad d3 42 
+    e2 4d 13 50 
+    44 8f 0e f3 
+    35 ca 7b 3e 
+  [After ShiftRows] State: 
+    1d ad d3 42 
+    4d 13 50 e2 
+    0e f3 44 8f 
+    3e 35 ca 7b 
+  [After MixColumns] State: 
+    dd b2 c3 4d 
+    ab b0 75 6c 
+    0e 1c 4e 28 
+    18 66 f5 5d 
+  [After AddRoundKey] State: 
+    93 8b 21 5c 
+    d4 8a a1 d1 
+    ac ba 5b 46 
+    a0 a1 34 48 
+Round 2:
+  [After SubBytes] State: 
+    dc 3d fd 4a 
+    48 7e 32 3e 
+    91 f4 39 5a 
+    e0 32 18 52 
+  [After ShiftRows] State: 
+    dc 3d fd 4a 
+    7e 32 3e 48 
+    39 5a 91 f4 
+    52 e0 32 18 
+  [After MixColumns] State: 
+    4a 96 00 a0 
+    39 57 1b c5 
+    26 80 ac d9 
+    9c f4 d7 52 
+  [After AddRoundKey] State: 
+    7c 99 ed 5c 
+    d9 8d 15 76 
+    dd dd e4 ff 
+    a6 09 eb 7b 
+Round 3:
+  [After SubBytes] State: 
+    10 ee 55 4a 
+    35 5d 59 38 
+    c1 c1 69 16 
+    24 01 e9 21 
+  [After ShiftRows] State: 
+    10 ee 55 4a 
+    5d 59 38 35 
+    69 16 c1 c1 
+    21 24 01 e9 
+  [After MixColumns] State: 
+    8f 1e 22 e3 
+    30 42 7c 91 
+    fc f7 f7 c6 
+    46 2e 04 e3 
+  [After AddRoundKey] State: 
+    d0 4e 9f a2 
+    27 8f bf e1 
+    a2 f4 bc ab 
+    cc 59 4f 81 
+Round 4:
+  [After SubBytes] State: 
+    70 2f db 3a 
+    cc 73 08 f8 
+    3a bf 65 62 
+    4b cb 84 0c 
+  [After ShiftRows] State: 
+    70 2f db 3a 
+    73 08 f8 cc 
+    65 62 3a bf 
+    0c 4b cb 84 
+  [After MixColumns] State: 
+    1c 6f 4f 00 
+    35 d2 b5 e7 
+    dd 3e 11 04 
+    9e 8d 39 2e 
+  [After AddRoundKey] State: 
+    1a 39 a4 aa 
+    1e 34 90 b2 
+    29 c9 ad d5 
+    97 f3 0c 79 
+Round 5:
+  [After SubBytes] State: 
+    a2 12 49 ac 
+    72 18 60 37 
+    a5 dd 95 03 
+    88 0d fe b6 
+  [After ShiftRows] State: 
+    a2 12 49 ac 
+    18 60 37 72 
+    95 03 a5 dd 
+    b6 88 0d fe 
+  [After MixColumns] State: 
+    54 0f 63 f6 
+    80 5f de ca 
+    4a f7 38 66 
+    07 5e 53 a7 
+  [After AddRoundKey] State: 
+    be b3 34 0b 
+    95 ac 08 49 
+    e5 af dc 53 
+    a2 85 bd 1e 
+Round 6:
+  [After SubBytes] State: 
+    ae 6d 18 2b 
+    2a 91 30 3b 
+    d9 79 86 ed 
+    3a 97 7a 72 
+  [After ShiftRows] State: 
+    ae 6d 18 2b 
+    91 30 3b 2a 
+    86 ed d9 79 
+    72 3a 97 7a 
+  [After MixColumns] State: 
+    1b 5d 33 2b 
+    74 1b 89 8e 
+    be d2 28 7d 
+    1a 1e ff da 
+  [After AddRoundKey] State: 
+    3d c7 fe 1b 
+    f7 6b 2f ab 
+    47 73 6d 0d 
+    eb 34 3b a7 
+Round 7:
+  [After SubBytes] State: 
+    27 c6 bb af 
+    68 7f 15 62 
+    a0 8f 3c d7 
+    e9 18 e2 5c 
+  [After ShiftRows] State: 
+    27 c6 bb af 
+    7f 15 62 68 
+    3c d7 a0 8f 
+    5c e9 18 e2 
+  [After MixColumns] State: 
+    af 96 73 90 
+    c1 67 9c 17 
+    c4 46 aa ff 
+    92 5a 24 d2 
+  [After AddRoundKey] State: 
+    f6 55 7d ae 
+    13 c5 98 36 
+    c2 e1 48 6d 
+    67 85 3f b4 
+Round 8:
+  [After SubBytes] State: 
+    42 fc ff e4 
+    7d a6 46 05 
+    25 f8 52 3c 
+    85 97 75 8d 
+  [After ShiftRows] State: 
+    42 fc ff e4 
+    a6 46 05 7d 
+    52 3c 25 f8 
+    8d 85 97 75 
+  [After MixColumns] State: 
+    aa 90 58 d9 
+    6e b1 0d 78 
+    cc 56 12 ed 
+    33 74 0f 58 
+  [After AddRoundKey] State: 
+    8e 77 b1 0e 
+    f3 8e 36 62 
+    f9 c4 62 0f 
+    74 ec 8c bd 
+Round 9:
+  [After SubBytes] State: 
+    19 f5 c8 ab 
+    0d 19 05 aa 
+    99 1c aa 76 
+    92 ce 64 7a 
+  [After ShiftRows] State: 
+    19 f5 c8 ab 
+    19 05 aa 0d 
+    aa 76 99 1c 
+    7a 92 ce 64 
+  [After MixColumns] State: 
+    c9 1a 39 22 
+    b4 f7 f9 f1 
+    c1 b1 02 32 
+    6c 48 f7 3f 
+  [After AddRoundKey] State: 
+    54 60 aa 66 
+    b1 cd f8 ea 
+    2d cf 0c de 
+    25 99 a5 88 
+Round 10:
+  [After SubBytes] State: 
+    20 d0 ac 33 
+    c8 bd 41 87 
+    d8 8a fe 1d 
+    3f ee 06 c4 
+  [After ShiftRows] State: 
+    20 d0 ac 33 
+    bd 41 87 c8 
+    fe 1d d8 8a 
+    c4 3f ee 06 
+  [Final State] State: 
+    24 ae 41 9a 
+    76 b0 77 23 
+    bb 26 ed 53 
+    96 bc 3f 60 
+
+=== START DECRYPTION ===
+
+--- Decrypting New Block ---
+  [Initial AddRoundKey] State: 
+    20 d0 ac 33 
+    bd 41 87 c8 
+    fe 1d d8 8a 
+    c4 3f ee 06 
+Round 1:
+  [After InvShiftRows] State: 
+    20 d0 ac 33 
+    c8 bd 41 87 
+    d8 8a fe 1d 
+    3f ee 06 c4 
+  [After InvSubBytes] State: 
+    54 60 aa 66 
+    b1 cd f8 ea 
+    2d cf 0c de 
+    25 99 a5 88 
+  [After AddRoundKey] State: 
+    c9 1a 39 22 
+    b4 f7 f9 f1 
+    c1 b1 02 32 
+    6c 48 f7 3f 
+  [After InvMixColumns] State: 
+    19 f5 c8 ab 
+    19 05 aa 0d 
+    aa 76 99 1c 
+    7a 92 ce 64 
+Round 2:
+  [After InvShiftRows] State: 
+    19 f5 c8 ab 
+    0d 19 05 aa 
+    99 1c aa 76 
+    92 ce 64 7a 
+  [After InvSubBytes] State: 
+    8e 77 b1 0e 
+    f3 8e 36 62 
+    f9 c4 62 0f 
+    74 ec 8c bd 
+  [After AddRoundKey] State: 
+    aa 90 58 d9 
+    6e b1 0d 78 
+    cc 56 12 ed 
+    33 74 0f 58 
+  [After InvMixColumns] State: 
+    42 fc ff e4 
+    a6 46 05 7d 
+    52 3c 25 f8 
+    8d 85 97 75 
+Round 3:
+  [After InvShiftRows] State: 
+    42 fc ff e4 
+    7d a6 46 05 
+    25 f8 52 3c 
+    85 97 75 8d 
+  [After InvSubBytes] State: 
+    f6 55 7d ae 
+    13 c5 98 36 
+    c2 e1 48 6d 
+    67 85 3f b4 
+  [After AddRoundKey] State: 
+    af 96 73 90 
+    c1 67 9c 17 
+    c4 46 aa ff 
+    92 5a 24 d2 
+  [After InvMixColumns] State: 
+    27 c6 bb af 
+    7f 15 62 68 
+    3c d7 a0 8f 
+    5c e9 18 e2 
+Round 4:
+  [After InvShiftRows] State: 
+    27 c6 bb af 
+    68 7f 15 62 
+    a0 8f 3c d7 
+    e9 18 e2 5c 
+  [After InvSubBytes] State: 
+    3d c7 fe 1b 
+    f7 6b 2f ab 
+    47 73 6d 0d 
+    eb 34 3b a7 
+  [After AddRoundKey] State: 
+    1b 5d 33 2b 
+    74 1b 89 8e 
+    be d2 28 7d 
+    1a 1e ff da 
+  [After InvMixColumns] State: 
+    ae 6d 18 2b 
+    91 30 3b 2a 
+    86 ed d9 79 
+    72 3a 97 7a 
+Round 5:
+  [After InvShiftRows] State: 
+    ae 6d 18 2b 
+    2a 91 30 3b 
+    d9 79 86 ed 
+    3a 97 7a 72 
+  [After InvSubBytes] State: 
+    be b3 34 0b 
+    95 ac 08 49 
+    e5 af dc 53 
+    a2 85 bd 1e 
+  [After AddRoundKey] State: 
+    54 0f 63 f6 
+    80 5f de ca 
+    4a f7 38 66 
+    07 5e 53 a7 
+  [After InvMixColumns] State: 
+    a2 12 49 ac 
+    18 60 37 72 
+    95 03 a5 dd 
+    b6 88 0d fe 
+Round 6:
+  [After InvShiftRows] State: 
+    a2 12 49 ac 
+    72 18 60 37 
+    a5 dd 95 03 
+    88 0d fe b6 
+  [After InvSubBytes] State: 
+    1a 39 a4 aa 
+    1e 34 90 b2 
+    29 c9 ad d5 
+    97 f3 0c 79 
+  [After AddRoundKey] State: 
+    1c 6f 4f 00 
+    35 d2 b5 e7 
+    dd 3e 11 04 
+    9e 8d 39 2e 
+  [After InvMixColumns] State: 
+    70 2f db 3a 
+    73 08 f8 cc 
+    65 62 3a bf 
+    0c 4b cb 84 
+Round 7:
+  [After InvShiftRows] State: 
+    70 2f db 3a 
+    cc 73 08 f8 
+    3a bf 65 62 
+    4b cb 84 0c 
+  [After InvSubBytes] State: 
+    d0 4e 9f a2 
+    27 8f bf e1 
+    a2 f4 bc ab 
+    cc 59 4f 81 
+  [After AddRoundKey] State: 
+    8f 1e 22 e3 
+    30 42 7c 91 
+    fc f7 f7 c6 
+    46 2e 04 e3 
+  [After InvMixColumns] State: 
+    10 ee 55 4a 
+    5d 59 38 35 
+    69 16 c1 c1 
+    21 24 01 e9 
+Round 8:
+  [After InvShiftRows] State: 
+    10 ee 55 4a 
+    35 5d 59 38 
+    c1 c1 69 16 
+    24 01 e9 21 
+  [After InvSubBytes] State: 
+    7c 99 ed 5c 
+    d9 8d 15 76 
+    dd dd e4 ff 
+    a6 09 eb 7b 
+  [After AddRoundKey] State: 
+    4a 96 00 a0 
+    39 57 1b c5 
+    26 80 ac d9 
+    9c f4 d7 52 
+  [After InvMixColumns] State: 
+    dc 3d fd 4a 
+    7e 32 3e 48 
+    39 5a 91 f4 
+    52 e0 32 18 
+Round 9:
+  [After InvShiftRows] State: 
+    dc 3d fd 4a 
+    48 7e 32 3e 
+    91 f4 39 5a 
+    e0 32 18 52 
+  [After InvSubBytes] State: 
+    93 8b 21 5c 
+    d4 8a a1 d1 
+    ac ba 5b 46 
+    a0 a1 34 48 
+  [After AddRoundKey] State: 
+    dd b2 c3 4d 
+    ab b0 75 6c 
+    0e 1c 4e 28 
+    18 66 f5 5d 
+  [After InvMixColumns] State: 
+    1d ad d3 42 
+    4d 13 50 e2 
+    0e f3 44 8f 
+    3e 35 ca 7b 
+Round 10:
+  [After InvShiftRows] State: 
+    1d ad d3 42 
+    e2 4d 13 50 
+    44 8f 0e f3 
+    35 ca 7b 3e 
+  [After InvSubBytes] State: 
+    de 18 a9 f6 
+    3b 65 82 6c 
+    86 73 d7 7e 
+    d9 10 03 d1 
+  [Final State] State: 
+    68 6f 72 05 
+    65 20 6c 05 
+    6c 77 64 05 
+    6c 6f 05 05 
